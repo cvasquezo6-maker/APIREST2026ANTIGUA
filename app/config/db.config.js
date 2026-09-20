@@ -1,7 +1,7 @@
 module.exports = {
   HOST: "ep-orange-darkness-atewj8ks-pooler.c-9.us-east-1.aws.neon.tech",
   USER: "neondb_owner",
-  PASSWORD: "npg_Rz7rHsCpqy2Q",
+  PASSWORD: "npg_27dXeSMDsPLW",
   DB: "neondb",
   dialect: "postgres",
   pool: {

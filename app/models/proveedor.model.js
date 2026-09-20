@@ -6,22 +6,20 @@ module.exports = (sequelize, Sequelize) => {
         nombre: {
             type: Sequelize.STRING
         },
-        apellido: {
+        nit: {
             type: Sequelize.STRING
         },
-        direccion: {
-            type: Sequelize.STRING
-        },
-        correo: {
-            type: Sequelize.STRING
-        },
-        
         telefono: {
             type: Sequelize.STRING
         },
-        ingreso:{
-            type: Sequelize.DATE
+        email: {
+            type: Sequelize.STRING
         },
+        
+        direccion: {
+            type: Sequelize.STRING
+        },
+
         status: {
             type: Sequelize.BOOLEAN
         }

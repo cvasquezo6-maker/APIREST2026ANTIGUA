@@ -22,5 +22,5 @@ module.exports = app => {
 
     // Endpoint principal
     // Ejemplo: http://localhost:8081/api/product/
-    app.use("/api/product", router);
+    app.use("/api/productos", router);
 };

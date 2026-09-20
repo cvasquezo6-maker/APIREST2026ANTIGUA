@@ -7,9 +7,9 @@ const Op = db.Sequelize.Op;
 exports.create = (req, res) => {
 
     // Validar datos
-    if (!req.body.nombre || req.body.precio == null || req.body.stock == null) {
+    if (!req.body.nombre || req.body.precio == null ||req.body.costo == null || req.body.stock == null || req.body.ingreso == null || req.body.status == null) {
         res.status(400).send({
-            message: "Los campos nombre, precio y stock son obligatorios."
+            message: "Los campos nombre, precio, costo, stock, ingreso y status son obligatorios."
         });
         return;
     }
@@ -18,7 +18,10 @@ exports.create = (req, res) => {
     const producto = {
         nombre: req.body.nombre,
         precio: req.body.precio,
-        stock: req.body.stock
+        costo: req.body.costo,
+        stock: req.body.stock,
+        ingreso: req.body.ingreso,
+        status: req.body.status
     };
 
     // Guardar en la base de datos

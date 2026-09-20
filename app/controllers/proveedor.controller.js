@@ -17,11 +17,10 @@ exports.create = (req, res) => {
     const proveedor = {
 
         nombre: req.body.nombre,
-        apellido: req.body.apellido,
-        direccion: req.body.direccion, 
-        correo: req.body.correo,
+        nit: req.body.nit,
         telefono: req.body.telefono,
-        ingreso: req.body.ingreso,
+        email: req.body.email,
+        direccion: req.body.direccion, 
         // utilizando ? nos ayuda a indicar que el paramatro puede ser opcional dado que si no viene, le podemos asignar un valor default
         status: req.body.status ? req.body.status : false
     };

@@ -10,12 +10,25 @@ module.exports = (sequelize, Sequelize) => {
         },
 
         precio: {
-            type: Sequelize.FLOAT,
+            type: Sequelize.DECIMAL(10,2),
+            allowNull: false
+        },
+        costo: {
+            type: Sequelize.DECIMAL(10,2),
             allowNull: false
         },
 
         stock: {
             type: Sequelize.INTEGER,
+            allowNull: false
+        },
+        ingreso: {
+            type: Sequelize.INTEGER,
+            allowNull: false
+        },
+
+        status: {
+            type: Sequelize.STRING,
             allowNull: false
         }
 
